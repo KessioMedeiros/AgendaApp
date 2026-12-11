@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kessi\\Documents\\Project\\Project.csproj": {}
+    "C:\\Users\\kessi\\Documents\\AgendaApp.Api\\Project.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kessi\\Documents\\Project\\Project.csproj": {
+    "C:\\Users\\kessi\\Documents\\AgendaApp.Api\\Project.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kessi\\Documents\\Project\\Project.csproj",
+        "projectUniqueName": "C:\\Users\\kessi\\Documents\\AgendaApp.Api\\Project.csproj",
         "projectName": "Project",
-        "projectPath": "C:\\Users\\kessi\\Documents\\Project\\Project.csproj",
+        "projectPath": "C:\\Users\\kessi\\Documents\\AgendaApp.Api\\Project.csproj",
         "packagesPath": "C:\\Users\\kessi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kessi\\Documents\\Project\\obj\\",
+        "outputPath": "C:\\Users\\kessi\\Documents\\AgendaApp.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

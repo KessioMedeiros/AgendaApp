@@ -88,6 +88,10 @@ $RECYCLE.BIN/
 # Other tools
 # ==========================================
 
+**/bin/
+**/obj/
+
+
 _ReSharper*/
 NCrunch/
 .ncrunch*

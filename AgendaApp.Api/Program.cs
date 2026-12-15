@@ -1,3 +1,7 @@
+using AgendaApp.Data.Entities;
+using AutoMapper;
+using Project.Mappings;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -7,6 +11,8 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+/*TODO, GERAR LICENÇA E IMPLEMENTAR AUTO MAPPER*/
+//builder.Services.AddAutoMapper();
 
 var app = builder.Build();
 

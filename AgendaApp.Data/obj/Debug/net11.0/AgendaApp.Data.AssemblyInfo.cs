@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AgendaApp.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aa8ed712364ecaefa70f38312918df035e1f1557")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22f4a0fb3c42344e9983ea64b257a3c415a685a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("AgendaApp.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AgendaApp.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

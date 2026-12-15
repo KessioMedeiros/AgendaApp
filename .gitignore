@@ -4,8 +4,6 @@
 # ==========================================
 
 # Build
-[Bb]in/
-[Oo]bj/
 artifacts/
 [Dd]ebug/
 [Rr]elease/
@@ -88,9 +86,11 @@ $RECYCLE.BIN/
 # Other tools
 # ==========================================
 
+# .NET generated files
 **/bin/
 **/obj/
-
+**/[Bb]in/
+**/[Oo]bj/
 
 _ReSharper*/
 NCrunch/
